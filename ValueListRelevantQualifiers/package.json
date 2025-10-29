@@ -1,0 +1,23 @@
+{
+	"name": "vhWithQualifiers",
+	"version": "0.0.1",
+	"private": true,
+	"sapuxLayer": "CUSTOMER_BASE",
+	"description": "",
+	"keywords": [
+		"ui5",
+		"openui5",
+		"sapui5"
+	],
+	"main": "webapp/index.html",
+	"scripts": {
+			"start": "fiori run --config ./ui5-mock.yaml --open \"index.html?sap-ui-xx-viewCache=false\""
+	},
+	"devDependencies": {
+		"@sap-ux/ui5-middleware-fe-mockserver": "^2.3.18",
+		"@sap-ux/fe-mockserver-plugin-cds": "^1.2.6",
+		"@sap/ux-ui5-tooling": "^1.19.3",
+		"@ui5/cli": "^4.0.32",
+		"rimraf": "3.0.2"
+	}
+}
